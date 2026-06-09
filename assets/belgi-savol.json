@@ -1,0 +1,627 @@
+[
+  {
+    "id": 1,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Shlagbaumli temir yo'l kesishmasi'ni bildiradi?",
+    "correctAnswerId": "1",
+    "options": [
+      { "id": "1", "imageName": "a8caf81b9eeee75855b0131ead902470.webp" },
+      { "id": "2", "imageName": "e83b727d9af45b28716a71c93d6074d5.webp" },
+      { "id": "4", "imageName": "ebe823d34b7af01006e43750e938056d.webp" },
+      { "id": "6", "imageName": "546dba3eb922f17c7dedde4c3ad1d9ff.webp" }
+    ]
+  },
+  {
+    "id": 2,
+    "type": "image_to_text",
+    "question": "Ushbu ogohlantiruvchi belgi nimani bildiradi?",
+    "imageName": "e6fcea8ed20a3f1aebaffa7517c0a1d2.webp",
+    "correctAnswerId": "31",
+    "options": [
+      { "id": "31", "text": "Piyodalar o’tish joyi (Ogohlantiruvchi)" },
+      { "id": "149", "text": "Piyodalar o’tish joyi (Axborot)" },
+      { "id": "32", "text": "Bolalar" },
+      { "id": "34", "text": "Ta’mirlash ishlari" }
+    ]
+  },
+  {
+    "id": 3,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Teng ahamiyatli yo’llar kesishuvi'ni ko'rsatadi?",
+    "correctAnswerId": "13",
+    "options": [
+      { "id": "13", "imageName": "f23606dbe3369a1351da77ecbd8b9c01.webp" },
+      { "id": "47", "imageName": "af19556297023cbecc8f964b11c62bf1.webp" },
+      { "id": "49", "imageName": "067ec4c9384f29bf10ce2e57ddae8aaa.webp" },
+      { "id": "15", "imageName": "51f502cbd2f70dfdaa492969bd49e10b.webp" }
+    ]
+  },
+  {
+    "id": 4,
+    "type": "image_to_text",
+    "question": "Bu belgi haydovchini nimadan ogohlantirmoqda?",
+    "imageName": "63ad8057ae1de8a130ef5ca252add9e4.webp",
+    "correctAnswerId": "36",
+    "options": [
+      { "id": "36", "text": "Yovvoyi hayvonlar" },
+      { "id": "35", "text": "Mol haydab o’tish" },
+      { "id": "115", "text": "Otda yurish yo'li" },
+      { "id": "31", "text": "Piyodalar o'tish joyi" }
+    ]
+  },
+  {
+    "id": 5,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Asosiy yo’l' hisoblanadi?",
+    "correctAnswerId": "47",
+    "options": [
+      { "id": "47", "imageName": "af19556297023cbecc8f964b11c62bf1.webp" },
+      { "id": "48", "imageName": "3c4a19cf6f5cab3089bcf4cf26cf7b75.webp" },
+      { "id": "52", "imageName": "b8f8cfa8ec28abff0208eecf130b1df2.webp" },
+      { "id": "54", "imageName": "d65a3509fbf588adcdb715f98b4ea5ad.webp" }
+    ]
+  },
+  {
+    "id": 6,
+    "type": "image_to_text",
+    "question": "Ushbu belgi chorrahada qanday harakatlanish tartibini belgilaydi?",
+    "imageName": "0e37af0ce40967f045f243d800743850.webp",
+    "correctAnswerId": "53",
+    "options": [
+      { "id": "53", "text": "To’xtamasdan harakatlanish taqiqlangan (STOP)" },
+      { "id": "52", "text": "Yo’l bering" },
+      { "id": "57", "text": "Harakatlanish ta'qiqlangan" },
+      { "id": "56", "text": "Kirish ta'qiqlangan" }
+    ]
+  },
+  {
+    "id": 7,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Ro’para harakatlanishning ustunligi'ni bildiradi (Siz kutib turishingiz kerak)?",
+    "correctAnswerId": "54",
+    "options": [
+      { "id": "54", "imageName": "d65a3509fbf588adcdb715f98b4ea5ad.webp" },
+      { "id": "55", "imageName": "63148eca2345abd5eb1c047ac4b0fb51.webp" },
+      { "id": "30", "imageName": "c32aa75e2f2e33c313afe4feb3f86195.webp" },
+      { "id": "52", "imageName": "b8f8cfa8ec28abff0208eecf130b1df2.webp" }
+    ]
+  },
+  {
+    "id": 8,
+    "type": "image_to_text",
+    "question": "Bu belgi nimani ta'qiqlaydi?",
+    "imageName": "bc0128ccfc6b5e65be5f7f7fa4c6652e.webp",
+    "correctAnswerId": "56",
+    "options": [
+      { "id": "56", "text": "Kirish ta'qiqlangan (G'isht)" },
+      { "id": "57", "text": "Harakatlanish ta'qiqlangan" },
+      { "id": "58", "text": "Mexanik transport taqiqlangan" },
+      { "id": "84", "text": "To'xtash taqiqlangan" }
+    ]
+  },
+  {
+    "id": 9,
+    "type": "text_to_image",
+    "question": "Qaysi belgi faqat 'Yuk avtomobillarining harakatlanishi taqiqlangan'ligini ko'rsatadi?",
+    "correctAnswerId": "59",
+    "options": [
+      { "id": "59", "imageName": "b3bb92e4d6491abc968b3b882f13800d.webp" },
+      { "id": "58", "imageName": "a53843ab33763616bf96d216933ef0f5.webp" },
+      { "id": "62", "imageName": "c5c8eb93719ea2cc1d2d76686dc70089.webp" },
+      { "id": "61", "imageName": "49bb1b7776d8651d2156bc47c0413eec.webp" }
+    ]
+  },
+  {
+    "id": 10,
+    "type": "image_to_text",
+    "question": "Ushbu belgi qaysi transport vositasiga ta'qiq qo'yadi?",
+    "imageName": "372acb948e6387606672606f013958d9.webp",
+    "correctAnswerId": "64",
+    "options": [
+      { "id": "64", "text": "Velosipedda harakatlanish ta'qiqlangan" },
+      { "id": "60", "text": "Mototsikllar harakatlanishi taqiqlangan" },
+      { "id": "65", "text": "Piyodalarning harakatlanishi ta'qiqlangan" },
+      { "id": "102", "text": "Velosiped yo’lkasi (ruxsat etilgan)" }
+    ]
+  },
+  {
+    "id": 11,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'O’ngga burilish ta'qiqlanadi' degan ma'noni bildiradi?",
+    "correctAnswerId": "74",
+    "options": [
+      { "id": "74", "imageName": "e31c8892a50fcf4932e646c57b3a7785.webp" },
+      { "id": "75", "imageName": "0fb97281067cc1ae7a3d76fb22c63fca.webp" },
+      { "id": "76", "imageName": "94b5b1d4ee812b9370fce53c110b2a7f.webp" },
+      { "id": "43", "imageName": "16ef147c04b1efca255291fe74ca61b7.webp" }
+    ]
+  },
+  {
+    "id": 12,
+    "type": "image_to_text",
+    "question": "Bu belgi nimani anglatadi?",
+    "imageName": "fe429857f2fb9e95498f16972158ca73.webp",
+    "correctAnswerId": "77",
+    "options": [
+      { "id": "77", "text": "Quvib o’tish taqiqlanadi" },
+      { "id": "78", "text": "Quvib o’tish ta'qiqlangan hududning oxiri" },
+      { "id": "79", "text": "Yuk avtomobillarida quvib o’tish taqiqlangan" },
+      { "id": "55", "text": "Ro’paradagi harakatlanishga nisbatan imtiyoz" }
+    ]
+  },
+  {
+    "id": 13,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Yuqori tezlik cheklangan (50 km/s)' ekanligini ko'rsatadi?",
+    "correctAnswerId": "81",
+    "options": [
+      { "id": "81", "imageName": "0bf7b8ee40de51f674a5973145ebc5f7.webp" },
+      { "id": "82", "imageName": "d4d248dfd6e88f3e38d380b99489aa0d.webp" },
+      { "id": "110", "imageName": "55ba8f5b2b0ed14037681f93172b9554.webp" },
+      { "id": "155", "imageName": "592c22fb94c7ff54873550271f7a3cbb.webp" }
+    ]
+  },
+  {
+    "id": 14,
+    "type": "image_to_text",
+    "question": "Ushbu belgi (ko'k fon, qizil chiziq) nimani bildiradi?",
+    "imageName": "e734905ba1e43ec0bcf024c02adbd25f.webp",
+    "correctAnswerId": "84",
+    "options": [
+      { "id": "84", "text": "To’xtash taqiqlangan (mutlaqo)" },
+      { "id": "85", "text": "To’xtab turish taqiqlangan (uzoq vaqt)" },
+      { "id": "86", "text": "Toq kunlar to’xtab turish taqiq" },
+      { "id": "56", "text": "Kirish ta'qiqlangan" }
+    ]
+  },
+  {
+    "id": 15,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'To’xtab turish ta'qiqlangan' (faqat uzoq vaqtga) ma'nosini beradi?",
+    "correctAnswerId": "85",
+    "options": [
+      { "id": "85", "imageName": "2ab1449751905e44ff51b6ef77286f40.webp" },
+      { "id": "84", "imageName": "e734905ba1e43ec0bcf024c02adbd25f.webp" },
+      { "id": "87", "imageName": "f453580dada8e416bfd494fce89f3d2c.webp" },
+      { "id": "57", "imageName": "14d3662dd3036887c0498a2613ca1893.webp" }
+    ]
+  },
+  {
+    "id": 16,
+    "type": "image_to_text",
+    "question": "Bu belgi haydovchiga qanday buyruq beradi?",
+    "imageName": "4c8df6d372201036595056fc6710322e.webp",
+    "correctAnswerId": "91",
+    "options": [
+      { "id": "91", "text": "Faqat to’g’riga harakatlanish" },
+      { "id": "120", "text": "Bir tomonlama harakatlanish yo’li" },
+      { "id": "47", "text": "Asosiy yo’l" },
+      { "id": "94", "text": "To’g’riga yoki o’ngga harakatlanish" }
+    ]
+  },
+  {
+    "id": 17,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Aylanma harakatlanish' (Krugovoy) buyrug'ini beradi?",
+    "correctAnswerId": "100",
+    "options": [
+      { "id": "100", "imageName": "f31384162d4af93b417779aacc008fca.webp" },
+      { "id": "14", "imageName": "c1314181b59e575342e61ed95ff3fcef.webp" },
+      { "id": "76", "imageName": "94b5b1d4ee812b9370fce53c110b2a7f.webp" },
+      { "id": "180", "imageName": "af76a4849e02707aa714b0288007939e.webp" }
+    ]
+  },
+  {
+    "id": 18,
+    "type": "image_to_text",
+    "question": "Ushbu belgi qanday transport turiga ruxsat beradi?",
+    "imageName": "e8f631e7d188f9c9f55d8bdfc833f3c1.webp",
+    "correctAnswerId": "101",
+    "options": [
+      { "id": "101", "text": "Yengil avtomobillar harakati" },
+      { "id": "59", "text": "Yuk avtomobillari taqiq" },
+      { "id": "118", "text": "Avtomobillar uchun yo’l" },
+      { "id": "201", "text": "Avtoservis" }
+    ]
+  },
+  {
+    "id": 19,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Eng kam tezlik (50 km/s)' ni talab qiladi?",
+    "correctAnswerId": "110",
+    "options": [
+      { "id": "110", "imageName": "55ba8f5b2b0ed14037681f93172b9554.webp" },
+      { "id": "81", "imageName": "0bf7b8ee40de51f674a5973145ebc5f7.webp" },
+      { "id": "155", "imageName": "592c22fb94c7ff54873550271f7a3cbb.webp" },
+      { "id": "111", "imageName": "264ca3a611f6f143e792e22839541513.webp" }
+    ]
+  },
+  {
+    "id": 20,
+    "type": "image_to_text",
+    "question": "Bu yashil belgi nimani bildiradi?",
+    "imageName": "9a5e4e3cdac8fd18165c5276b39b8c60.webp",
+    "correctAnswerId": "116",
+    "options": [
+      { "id": "116", "text": "Avtomagistral" },
+      { "id": "118", "text": "Avtomobillar uchun yo’l" },
+      { "id": "47", "text": "Asosiy yo’l" },
+      { "id": "257", "text": "Asosiy yo’l yo’nalishi" }
+    ]
+  },
+  {
+    "id": 21,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Bir tomonlama harakatlanish yo’li'ni ko'rsatadi?",
+    "correctAnswerId": "120",
+    "options": [
+      { "id": "120", "imageName": "d62ac39d4291ea52df7b56555dd9a4c6.webp" },
+      { "id": "91", "imageName": "4c8df6d372201036595056fc6710322e.webp" },
+      { "id": "121", "imageName": "44cea18fcd17cd1ba5a54a5c281603d2.webp" },
+      { "id": "177", "imageName": "c10d5c518df1056ef9ce9c1381339c50.webp" }
+    ]
+  },
+  {
+    "id": 22,
+    "type": "image_to_text",
+    "question": "Ushbu belgi avtobuslar haqida nimani bildiradi?",
+    "imageName": "ba5e0777ad13a1e0b45f095ee661223d.webp",
+    "correctAnswerId": "138",
+    "options": [
+      { "id": "138", "text": "Avtobus uchun mo’ljallangan bo’lak" },
+      { "id": "145", "text": "Avtobus to’xtash joyi" },
+      { "id": "139", "text": "Avtobus bo’lagi bor yo’l" },
+      { "id": "231", "text": "Avtobuslar uchun (qo'shimcha)" }
+    ]
+  },
+  {
+    "id": 23,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Qayirilish joyi' (razvorot) ni ko'rsatadi?",
+    "correctAnswerId": "143",
+    "options": [
+      { "id": "143", "imageName": "e6406929485992a317eb5a51124f2cff.webp" },
+      { "id": "76", "imageName": "94b5b1d4ee812b9370fce53c110b2a7f.webp" },
+      { "id": "144", "imageName": "af2ae9504be398c94db626473cd8c3ee.webp" },
+      { "id": "100", "imageName": "f31384162d4af93b417779aacc008fca.webp" }
+    ]
+  },
+  {
+    "id": 24,
+    "type": "image_to_text",
+    "question": "Bu ko'k to'rtburchak belgi nimani anglatadi?",
+    "imageName": "78199853c2178564d1e71455dbeff35f.webp",
+    "correctAnswerId": "149",
+    "options": [
+      { "id": "149", "text": "Piyodalar o’tish joyi (Axborot)" },
+      { "id": "31", "text": "Piyodalar o’tish joyi (Ogohlantiruvchi)" },
+      { "id": "151", "text": "Yer osti o’tish joyi" },
+      { "id": "103", "text": "Piyodalar yo’lkasi" }
+    ]
+  },
+  {
+    "id": 25,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Yer osti o’tish joyi'ni bildiradi?",
+    "correctAnswerId": "151",
+    "options": [
+      { "id": "151", "imageName": "6acac287e17b2ead1af0df48b1c565fc.webp" },
+      { "id": "153", "imageName": "35591951348d4392c744d94b63c79be4.webp" },
+      { "id": "149", "imageName": "78199853c2178564d1e71455dbeff35f.webp" },
+      { "id": "31", "imageName": "e6fcea8ed20a3f1aebaffa7517c0a1d2.webp" }
+    ]
+  },
+  {
+    "id": 26,
+    "type": "image_to_text",
+    "question": "Ushbu belgi (Tuplik) nimani bildiradi?",
+    "imageName": "6dace053dba4ef2598922bc21a273790.webp",
+    "correctAnswerId": "156",
+    "options": [
+      { "id": "156", "text": "Oxiri berk yo’l (Tuplik)" },
+      { "id": "120", "text": "Bir tomonlama yo'l" },
+      { "id": "91", "text": "Harakatlanish to'g'riga" },
+      { "id": "56", "text": "Kirish ta'qiqlangan" }
+    ]
+  },
+  {
+    "id": 27,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Aholi yashaydigan joyning boshlanishi' (Oq fon)?",
+    "correctAnswerId": "166",
+    "options": [
+      { "id": "166", "imageName": "b4e96c7749f134c8bf6867a2135f7b28.webp" },
+      { "id": "168", "imageName": "d2be36cc779d7387d79f3627cf4b8de3.webp" },
+      { "id": "167", "imageName": "d8755ac25a8e8a437942335bb8a22a15.webp" },
+      { "id": "190", "imageName": "cf18653baa4d818b745ea491c3e42d83.webp" }
+    ]
+  },
+  {
+    "id": 28,
+    "type": "image_to_text",
+    "question": "Ushbu belgi qanday hudud boshlanishini bildiradi?",
+    "imageName": "cf18653baa4d818b745ea491c3e42d83.webp",
+    "correctAnswerId": "190",
+    "options": [
+      { "id": "190", "text": "Turar-joy dahasi (Jiloy zona)" },
+      { "id": "166", "text": "Aholi punkti" },
+      { "id": "32", "text": "Bolalar" },
+      { "id": "103", "text": "Piyodalar yo’lkasi" }
+    ]
+  },
+  {
+    "id": 29,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Foto va video radar' mavjudligini bildiradi?",
+    "correctAnswerId": "193",
+    "options": [
+      { "id": "193", "imageName": "d31fb8035fcd7924c1f5756c87545294.webp" },
+      { "id": "194", "imageName": "184782d00db18598ccebd88e0d8ded14.webp" },
+      { "id": "263", "imageName": "9ae41ce197b52143debbe37e8356b930.webp" },
+      { "id": "15", "imageName": "51f502cbd2f70dfdaa492969bd49e10b.webp" }
+    ]
+  },
+  {
+    "id": 30,
+    "type": "image_to_text",
+    "question": "Ushbu belgi qanday imkoniyat beradi?",
+    "imageName": "848ed90abf1b93ca15addaad0b78d5d7.webp",
+    "correctAnswerId": "195",
+    "options": [
+      { "id": "195", "text": "Qizil chiroqda o'ngga burilish" },
+      { "id": "15", "text": "Svetofor tartibga soladi" },
+      { "id": "92", "text": "Harakatlanish o'ngga" },
+      { "id": "74", "text": "O'ngga burilish taqiq" }
+    ]
+  },
+  {
+    "id": 31,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Tibbiy yordam ko’rsatish joyi'ni bildiradi?",
+    "correctAnswerId": "198",
+    "options": [
+      { "id": "198", "imageName": "c16b315e8d7870ba94a999290885b9dc.webp" },
+      { "id": "199", "imageName": "1f7501e761ab4adf572933e93853184d.webp" },
+      { "id": "203", "imageName": "93bb0f3e26f9269c4165815b5b3b780f.webp" },
+      { "id": "214", "imageName": "f5e1b422b47b025c23778d6f3119a1b6.webp" }
+    ]
+  },
+  {
+    "id": 32,
+    "type": "image_to_text",
+    "question": "Bu belgi haydovchiga nima haqida xabar beradi?",
+    "imageName": "fb6b6282bb710902ccd949286091a12a.webp",
+    "correctAnswerId": "200",
+    "options": [
+      { "id": "200", "text": "Yonilg’i shaxobchasi (AZS)" },
+      { "id": "201", "text": "Texnik xizmat ko’rsatish (STO)" },
+      { "id": "202", "text": "Avtomoyka" },
+      { "id": "205", "text": "Ichimlik suvi" }
+    ]
+  },
+  {
+    "id": 33,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Dam olish joyi'ni bildiradi?",
+    "correctAnswerId": "208",
+    "options": [
+      { "id": "208", "imageName": "2f522edf1046a131124890c0237a8528.webp" },
+      { "id": "207", "imageName": "cb96102187a0b6cdfa49776a3029b7e2.webp" },
+      { "id": "206", "imageName": "63af23f80d8589264651c2e6dfcb0fd2.webp" },
+      { "id": "190", "imageName": "cf18653baa4d818b745ea491c3e42d83.webp" }
+    ]
+  },
+  {
+    "id": 34,
+    "type": "image_to_text",
+    "question": "Qo'shimcha axborot: Bu belgi vaqt bo'yicha nimani bildiradi?",
+    "imageName": "54096c43556f89f2260a3c02fe12e0a3.webp",
+    "correctAnswerId": "239",
+    "options": [
+      { "id": "239", "text": "Amal qilish vaqti (8:00-17:30)" },
+      { "id": "236", "text": "Dam olish kunlari" },
+      { "id": "237", "text": "Ish kunlari" },
+      { "id": "253", "text": "Turish muddati cheklangan" }
+    ]
+  },
+  {
+    "id": 35,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Ish kunlari' (Dushanba-Juma) amal qilishini bildiradi?",
+    "correctAnswerId": "237",
+    "options": [
+      { "id": "237", "imageName": "733cb5c100feb9a47240b7fd42a2a744.webp" },
+      { "id": "236", "imageName": "569b00644357eeb049dfbff9aa43f3f8.webp" },
+      { "id": "238", "imageName": "5b222d9da08fe3f47ce216e19a01f6a5.webp" },
+      { "id": "239", "imageName": "54096c43556f89f2260a3c02fe12e0a3.webp" }
+    ]
+  },
+  {
+    "id": 36,
+    "type": "image_to_text",
+    "question": "Ushbu qo'shimcha belgi nima haqida ogohlantiradi?",
+    "imageName": "5c19574552e941eed9e3445ea6ec21ea.webp",
+    "correctAnswerId": "265",
+    "options": [
+      { "id": "265", "text": "Evakuator ishlamoqda" },
+      { "id": "201", "text": "Avtoservis" },
+      { "id": "84", "text": "To'xtash taqiqlangan" },
+      { "id": "252", "text": "Pullik xizmat" }
+    ]
+  },
+  {
+    "id": 37,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Xavfli burilish (o'ngga)' ekanligini bildiradi?",
+    "correctAnswerId": "18",
+    "options": [
+      { "id": "18", "imageName": "6a3a8414f98723a65fc87ce1803a7796.webp" },
+      { "id": "19", "imageName": "77896ea86da4cc353f60ede6908340cd.webp" },
+      { "id": "43", "imageName": "16ef147c04b1efca255291fe74ca61b7.webp" },
+      { "id": "92", "imageName": "8a7a931694689f9f61fcca81918ae309.webp" }
+    ]
+  },
+  {
+    "id": 38,
+    "type": "image_to_text",
+    "question": "Bu belgi yo'lning qanday qismini bildiradi?",
+    "imageName": "c6335fc95c5da31d0e73feda98987326.webp",
+    "correctAnswerId": "32",
+    "options": [
+      { "id": "32", "text": "Bolalar (ehtiyot bo'ling)" },
+      { "id": "31", "text": "Piyodalar o'tish joyi" },
+      { "id": "103", "text": "Piyodalar yo'lkasi" },
+      { "id": "190", "text": "Turar-joy dahasi" }
+    ]
+  },
+  {
+    "id": 39,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Sirpanchiq yo’l' haqida ogohlantiradi?",
+    "correctAnswerId": "24",
+    "options": [
+      { "id": "24", "imageName": "d4f511d4f579c77de8cdacf4cfc152bb.webp" },
+      { "id": "25", "imageName": "8c8cad81a9c5efcbef38ca8afe375275.webp" },
+      { "id": "26", "imageName": "d477c601327c81ff1cfc0271fe6fbca4.webp" },
+      { "id": "22", "imageName": "3fa40fa664a273648d765b8264e52b5c.webp" }
+    ]
+  },
+  {
+    "id": 40,
+    "type": "image_to_text",
+    "question": "Ushbu belgi qanday xavf haqida ogohlantiradi?",
+    "imageName": "6c2d637625e1da0415e9d33a3cd15533.webp",
+    "correctAnswerId": "34",
+    "options": [
+      { "id": "34", "text": "Ta’mirlash ishlari" },
+      { "id": "26", "text": "Tosh otilish xavfi" },
+      { "id": "41", "text": "Boshqa xavf-xatar" },
+      { "id": "151", "text": "Yer osti o'tish joyi" }
+    ]
+  },
+  {
+    "id": 41,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Shlagbaumsiz temir yo’l kesishmasi' (Parovoz rasmi) ni bildiradi?",
+    "correctAnswerId": "2",
+    "options": [
+      { "id": "2", "imageName": "e83b727d9af45b28716a71c93d6074d5.webp" },
+      { "id": "1", "imageName": "a8caf81b9eeee75855b0131ead902470.webp" },
+      { "id": "4", "imageName": "ebe823d34b7af01006e43750e938056d.webp" },
+      { "id": "12", "imageName": "f99f4262ec68a79fd72fe2d60938ed5e.webp" }
+    ]
+  },
+  {
+    "id": 42,
+    "type": "image_to_text",
+    "question": "Bu sariq romb shaklidagi belgi nimani bildiradi?",
+    "imageName": "af19556297023cbecc8f964b11c62bf1.webp",
+    "correctAnswerId": "47",
+    "options": [
+      { "id": "47", "text": "Asosiy yo’l" },
+      { "id": "48", "text": "Asosiy yo’lning oxiri" },
+      { "id": "52", "text": "Yo'l bering" },
+      { "id": "13", "text": "Teng yo'llar" }
+    ]
+  },
+  {
+    "id": 43,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Yo’l bering' buyrug'ini beradi?",
+    "correctAnswerId": "52",
+    "options": [
+      { "id": "52", "imageName": "b8f8cfa8ec28abff0208eecf130b1df2.webp" },
+      { "id": "53", "imageName": "0e37af0ce40967f045f243d800743850.webp" },
+      { "id": "54", "imageName": "d65a3509fbf588adcdb715f98b4ea5ad.webp" },
+      { "id": "47", "imageName": "af19556297023cbecc8f964b11c62bf1.webp" }
+    ]
+  },
+  {
+    "id": 44,
+    "type": "image_to_text",
+    "question": "Ushbu belgi qanday cheklovni nazarda tutadi?",
+    "imageName": "8d94749fee94e5e59bb9ac880222ad2a.webp",
+    "correctAnswerId": "66",
+    "options": [
+      { "id": "66", "text": "Vazn cheklangan (7t)" },
+      { "id": "67", "text": "O‘qqa tushadigan og‘irlik cheklangan" },
+      { "id": "68", "text": "Cheklangan balandlik" },
+      { "id": "59", "text": "Yuk avto taqiq" }
+    ]
+  },
+  {
+    "id": 45,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Tovush moslamalaridan foydalanish ta'qiqlangan' (Signal) ekanligini bildiradi?",
+    "correctAnswerId": "83",
+    "options": [
+      { "id": "83", "imageName": "d385e5891dd3be865bbf25e12231b259.webp" },
+      { "id": "84", "imageName": "e734905ba1e43ec0bcf024c02adbd25f.webp" },
+      { "id": "88", "imageName": "17059de17511ae559596dc96fb9e7675.webp" },
+      { "id": "57", "imageName": "14d3662dd3036887c0498a2613ca1893.webp" }
+    ]
+  },
+  {
+    "id": 46,
+    "type": "image_to_text",
+    "question": "Bu belgi nimani bekor qiladi?",
+    "imageName": "17059de17511ae559596dc96fb9e7675.webp",
+    "correctAnswerId": "88",
+    "options": [
+      { "id": "88", "text": "Barcha cheklovlarning oxiri" },
+      { "id": "82", "text": "Tezlik cheklovi oxiri" },
+      { "id": "78", "text": "Quvib o'tish taqiq oxiri" },
+      { "id": "48", "text": "Asosiy yo'l oxiri" }
+    ]
+  },
+  {
+    "id": 47,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Piyodalar yo’lkasi' (Dumaloq ko'k) hisoblanadi?",
+    "correctAnswerId": "103",
+    "options": [
+      { "id": "103", "imageName": "669265baf1c54d979e7f311f127f1181.webp" },
+      { "id": "149", "imageName": "78199853c2178564d1e71455dbeff35f.webp" },
+      { "id": "31", "imageName": "e6fcea8ed20a3f1aebaffa7517c0a1d2.webp" },
+      { "id": "102", "imageName": "57a603e46df425bff59a805934643724.webp" }
+    ]
+  },
+  {
+    "id": 48,
+    "type": "image_to_text",
+    "question": "Ushbu belgi (qora nuqta) nimani bildiradi?",
+    "imageName": "c1314181b59e575342e61ed95ff3fcef.webp",
+    "correctAnswerId": "14",
+    "options": [
+      { "id": "14", "text": "Aylanma harakatlanish bilan kesishuv" },
+      { "id": "100", "text": "Aylanma harakatlanish (Buyuruvchi)" },
+      { "id": "180", "text": "Aylanib o'tish tasviri" },
+      { "id": "13", "text": "Teng yo'llar" }
+    ]
+  },
+  {
+    "id": 49,
+    "type": "text_to_image",
+    "question": "Qaysi belgi 'Avtomobillarni yuvish joyi' (Moyka) ni bildiradi?",
+    "correctAnswerId": "202",
+    "options": [
+      { "id": "202", "imageName": "f6aa7add832f2954a5512a22bf6d18b4.webp" },
+      { "id": "201", "imageName": "73844391424c494a98c9326ae001fc88.webp" },
+      { "id": "200", "imageName": "fb6b6282bb710902ccd949286091a12a.webp" },
+      { "id": "205", "imageName": "951ea3ba2c277734fad12c032e56f36f.webp" }
+    ]
+  },
+  {
+    "id": 50,
+    "type": "image_to_text",
+    "question": "Ushbu belgi nimani taqiqlaydi?",
+    "imageName": "ef269f7aa275c0231e8277cae522664b.webp",
+    "correctAnswerId": "90",
+    "options": [
+      { "id": "90", "text": "Portlovchi yuk taqiq" },
+      { "id": "89", "text": "Xavfli yuk taqiq" },
+      { "id": "59", "text": "Yuk avtomobillari taqiq" },
+      { "id": "235", "text": "Xavfli yuk (Axborot)" }
+    ]
+  }
+]
